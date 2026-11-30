@@ -4,7 +4,7 @@ Official code for **PAST: Posterior-Conditioned Residual Learning for Long-Horiz
 
 PAST forecasts a ballistic trajectory to impact from a 1 s radar track. A drag-estimating unscented Kalman filter (UKF) supplies a physical forecast (the anchor) and its posterior; a sequence network learns the open-loop correction of the anchor, conditioned on anchor context and filter uncertainty. Sensor-randomized re-observation trains the correction across radar conditions. The residual interface accepts any backbone; validation selects TSMixer (PAST-TSMixer).
 
-On the paper's high-fidelity benchmark, PAST-TSMixer reaches 17.5 m average displacement error versus 39.9 m for the drag-UKF, lowers 90th-percentile impact-point error from 67.1 to 52.6 m, and lowers mean time-to-impact error from 0.229 to 0.079 s.
+On the paper's high-fidelity benchmark, PAST-TSMixer reaches 17.5 m average displacement error, 52% below the 36.3 m of the strongest physical baseline, a multiple-model UKF (MM-UKF-G). It lowers 90th-percentile impact-point error from 65.1 to 52.6 m and mean absolute time-to-impact error from 0.201 to 0.079 s.
 
 ## Contents
 
